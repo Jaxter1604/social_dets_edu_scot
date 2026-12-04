@@ -1,0 +1,30 @@
+{
+  "cross_sectional_2020": {
+    "n_rows_used": 6787,
+    "complete_cases_only": false,
+    "holdout_MAE": 0.26309847089912947,
+    "holdout_RMSE": 0.3431551224028934,
+    "holdout_R2": 0.5530870569174279,
+    "cv_R2_mean": 0.5629996325776461,
+    "cv_R2_std": 0.020652175262310165,
+    "cv_MAE_mean": 0.2636355142312531,
+    "cv_RMSE_mean": 0.34599311197159965
+  },
+  "cross_sectional_2016": {
+    "n_rows_used": 6962,
+    "complete_cases_only": false,
+    "holdout_MAE": 0.2724943528961664,
+    "holdout_RMSE": 0.38323534157291816,
+    "holdout_R2": 0.5688399323550386,
+    "cv_R2_mean": 0.5911676993718549,
+    "cv_R2_std": 0.02042649262591162,
+    "cv_MAE_mean": 0.2610056044433807,
+    "cv_RMSE_mean": 0.3585447207394091
+  },
+  "bottom_20pct_escape": {
+    "n_started_bottom_20pct": 1537,
+    "escape_rate": 0.4703968770331815,
+    "holdout_ROC_AUC": 0.5799615426281011,
+    "holdout_F1": 0.5337078651685393
+  }
+}
